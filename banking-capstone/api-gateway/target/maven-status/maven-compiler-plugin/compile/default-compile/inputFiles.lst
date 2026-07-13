@@ -1,0 +1,7 @@
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\config\GatewayConfig.java
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\config\DiscoveryConfig.java
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\exception\GlobalErrorWebExceptionHandler.java
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\filter\LoggingFilter.java
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\ApiGatewayApplication.java
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\config\SwaggerConfig.java
+C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\api-gateway\src\main\java\com\banking\gateway\filter\JwtAuthenticationFilter.java

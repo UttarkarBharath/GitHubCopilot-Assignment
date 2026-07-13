@@ -1,0 +1,111 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.banking:banking-eureka-server >------------------
+[INFO] Building banking-eureka-server 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ banking-eureka-server >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ banking-eureka-server ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ banking-eureka-server ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ banking-eureka-server ---
+[INFO] skip non existing resourceDirectory C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\banking-eureka-server\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ banking-eureka-server ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ banking-eureka-server <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ banking-eureka-server ---
+[INFO] Attaching agents: []
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-07-13T08:18:28.144+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.b.eureka.EurekaServerApplication       : Starting EurekaServerApplication using Java 21.0.10 with PID 29280 (C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\banking-eureka-server\target\classes started by UB115691 in C:\Users\UB115691\Documents\Labs Assignments\Copilot Assignment\banking-capstone\banking-eureka-server)
+2026-07-13T08:18:28.154+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.b.eureka.EurekaServerApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-13T08:18:31.406+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d15412a2-dedd-38bc-86c9-0f5a35ebb0de
+2026-07-13T08:18:32.449+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8761 (http)
+2026-07-13T08:18:32.496+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-13T08:18:32.499+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-07-13T08:18:32.857+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-13T08:18:32.861+05:30  INFO 29280 --- [banking-eureka-server] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4568 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-07-13T08:18:35.969+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2026-07-13T08:18:35.977+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2026-07-13T08:18:36.489+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2026-07-13T08:18:36.491+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2026-07-13T08:18:40.036+05:30  WARN 29280 --- [banking-eureka-server] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-13T08:18:40.109+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-13T08:18:40.197+05:30  INFO 29280 --- [banking-eureka-server] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-13T08:18:40.202+05:30  INFO 29280 --- [banking-eureka-server] [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2026-07-13T08:18:40.208+05:30  INFO 29280 --- [banking-eureka-server] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1783910920206 with initial instances count: 0
+2026-07-13T08:18:40.368+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2026-07-13T08:18:40.377+05:30  WARN 29280 --- [banking-eureka-server] [           main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-07-13T08:18:40.415+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2026-07-13T08:18:40.423+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2026-07-13T08:18:40.489+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-07-13T08:18:40.613+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application BANKING-EUREKA-SERVER with eureka with status UP
+2026-07-13T08:18:40.676+05:30  INFO 29280 --- [banking-eureka-server] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2026-07-13T08:18:40.681+05:30  INFO 29280 --- [banking-eureka-server] [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2026-07-13T08:18:40.684+05:30  INFO 29280 --- [banking-eureka-server] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2026-07-13T08:18:40.686+05:30  INFO 29280 --- [banking-eureka-server] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2026-07-13T08:18:40.687+05:30  INFO 29280 --- [banking-eureka-server] [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2026-07-13T08:18:40.697+05:30  INFO 29280 --- [banking-eureka-server] [       Thread-9] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2026-07-13T08:18:40.761+05:30  INFO 29280 --- [banking-eureka-server] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8761 (http) with context path ''
+2026-07-13T08:18:40.779+05:30  INFO 29280 --- [banking-eureka-server] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2026-07-13T08:18:41.131+05:30  INFO 29280 --- [banking-eureka-server] [           main] c.b.eureka.EurekaServerApplication       : Started EurekaServerApplication in 14.5 seconds (process running for 15.933)
+2026-07-13T08:19:40.691+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:20:37.318+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-13T08:20:37.320+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-13T08:20:37.327+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-07-13T08:20:40.693+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 1ms
+2026-07-13T08:21:40.695+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 2ms
+2026-07-13T08:22:40.696+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:23:40.696+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:24:40.696+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:25:03.035+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ACCOUNT-SERVICE/FREW69SLPC0135.ind.zensar.com:account-service:9003 with status UP (replication=false)
+2026-07-13T08:25:40.696+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:26:40.697+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:27:40.697+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:28:40.381+05:30  WARN 29280 --- [banking-eureka-server] [eerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-07-13T08:28:40.698+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:29:40.699+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:29:48.306+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance AUTH-SERVICE/FREW69SLPC0135.ind.zensar.com:auth-service:9001 with status UP (replication=false)
+2026-07-13T08:29:59.995+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance CUSTOMER-SERVICE/FREW69SLPC0135.ind.zensar.com:customer-service:9002 with status UP (replication=false)
+2026-07-13T08:30:13.355+05:30  INFO 29280 --- [banking-eureka-server] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Registered instance TRANSFER-SERVICE/FREW69SLPC0135.ind.zensar.com:transfer-service:9004 with status UP (replication=false)
+2026-07-13T08:30:23.824+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance FRAUD-AUDIT-SERVICE/FREW69SLPC0135.ind.zensar.com:fraud-audit-service:9005 with status UP (replication=false)
+2026-07-13T08:30:26.217+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-9] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/FREW69SLPC0135.ind.zensar.com:api-gateway:9000 with status UP (replication=false)
+2026-07-13T08:30:29.284+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance API-GATEWAY/FREW69SLPC0135.ind.zensar.com:api-gateway:9000 (replication=false)
+2026-07-13T08:30:40.699+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:31:35.673+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/FREW69SLPC0135.ind.zensar.com:api-gateway:9000 with status UP (replication=false)
+2026-07-13T08:31:38.714+05:30  INFO 29280 --- [banking-eureka-server] [io-8761-exec-10] c.n.e.registry.AbstractInstanceRegistry  : Cancelled instance API-GATEWAY/FREW69SLPC0135.ind.zensar.com:api-gateway:9000 (replication=false)
+2026-07-13T08:31:40.701+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 1ms
+2026-07-13T08:32:40.702+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:33:40.420+05:30  INFO 29280 --- [banking-eureka-server] [hresholdUpdater] c.n.e.r.PeerAwareInstanceRegistryImpl    : Current renewal threshold is : 10
+2026-07-13T08:33:40.702+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:34:39.333+05:30  INFO 29280 --- [banking-eureka-server] [nio-8761-exec-7] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/FREW69SLPC0135.ind.zensar.com:api-gateway:9000 with status UP (replication=false)
+2026-07-13T08:34:40.702+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:35:40.703+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:36:40.703+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:37:40.703+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:38:40.392+05:30  WARN 29280 --- [banking-eureka-server] [eerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2026-07-13T08:38:40.704+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
+2026-07-13T08:39:40.712+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 8ms
+2026-07-13T08:40:40.726+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 14ms
+2026-07-13T08:41:40.730+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 3ms
+2026-07-13T08:42:40.733+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 2ms
+2026-07-13T08:43:40.748+05:30  INFO 29280 --- [banking-eureka-server] [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 15ms

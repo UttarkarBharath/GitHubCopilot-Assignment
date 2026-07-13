@@ -1,0 +1,69 @@
+# Package Structures
+
+## Suggested Maven Module Layout
+```text
+banking-capstone/
+  banking-eureka-server/
+  auth-service/
+    src/
+      main/
+        java/com/banking/auth/
+          config/
+          controller/
+          dto/
+          entity/
+          exception/
+          repository/
+          service/
+          security/
+          util/
+      test/java/com/banking/auth/
+  customer-service/
+    src/
+      main/
+        java/com/banking/customer/
+          controller/
+          dto/
+          entity/
+          repository/
+          service/
+          mapper/
+      test/java/com/banking/customer/
+  account-service/
+    src/
+      main/
+        java/com/banking/account/
+          controller/
+          dto/
+          entity/
+          repository/
+          service/
+      test/java/com/banking/account/
+  transfer-service/
+    src/
+      main/
+        java/com/banking/transfer/
+          controller/
+          dto/
+          entity/
+          repository/
+          service/
+      test/java/com/banking/transfer/
+  fraud-audit-service/
+    src/
+      main/
+        java/com/banking/fraudaudit/
+          controller/
+          dto/
+          entity/
+          repository/
+          service/
+      test/java/com/banking/fraudaudit/
+  api-gateway/
+    src/
+      main/
+        java/com/banking/gateway/
+          config/
+          filter/
+          route/
+```
